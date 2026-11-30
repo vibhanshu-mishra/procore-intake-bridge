@@ -21,7 +21,7 @@ jobs:
           fetch-depth: 0
 
       - name: Scan changed code
-        uses: openqodex/openqodex@9d057d09347c5ce3ada31d214156760a5be55a12 # v0
+        uses: openqodex/openqodex@7685c86a9fee80d0466926bc63807b292e991dc3 # v0
         with:
           review: off
           upload-sarif: 'false'
